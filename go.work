@@ -10,6 +10,7 @@ use (
 	./if
 	./multi-module
 	./operator
+	./slice
 	./type
 	./var
 )
