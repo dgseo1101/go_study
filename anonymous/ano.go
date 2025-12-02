@@ -24,7 +24,7 @@ func main() {
 	r2 := calc(func(x int, y int) int { return x - y }, 10, 20)
 	fmt.Println(r2)
 
-	r3 := calc2(add, 10, 20)
+	r3 := calc2(add2, 10, 20)
 	fmt.Println(r3)
 
 	r4 := calc2(sub, 10, 20)
@@ -43,7 +43,7 @@ func calc2(f calculator, a int, b int) int {
 	return result
 }
 
-func add(i int, j int) int {
+func add2(i int, j int) int {
 	return i + j
 }
 
