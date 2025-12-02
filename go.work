@@ -1,0 +1,12 @@
+go 1.25.4
+
+use (
+	./example/hello
+	./for
+	./function
+	./if
+	./multi-module
+	./operator
+	./type
+	./var
+)
